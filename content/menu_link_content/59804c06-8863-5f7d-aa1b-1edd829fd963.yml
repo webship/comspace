@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 59804c06-8863-5f7d-aa1b-1edd829fd963
+  bundle: menu_link_content
+  default_langcode: en
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Dashboard
+  description:
+    -
+      value: 'Your dashboard'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      uri: 'internal:/admin/webdashboard'
+      title: ''
+      options: {  }
+  external:
+    -
+      value: false
+  weight:
+    -
+      value: -50
+  expanded:
+    -
+      value: false

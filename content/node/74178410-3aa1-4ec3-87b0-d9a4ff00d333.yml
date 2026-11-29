@@ -1,0 +1,40 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 74178410-3aa1-4ec3-87b0-d9a4ff00d333
+  bundle: product
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Team Notes'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /team-notes
+      langcode: en
+  body:
+    -
+      value: '<p>A shared notebook for teams: notes, checklists and decisions in one place.</p>'
+      format: content_format
+      summary: ''
+  field_offer_type:
+    -
+      value: product

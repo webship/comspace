@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e36ce16e-03f2-4a4d-85e2-66fd31842610
+  bundle: team_member
+  default_langcode: en
+  depends:
+    0667fa76-916c-4b77-b5bc-c00ca0fdd8f1: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Anna Novak'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /anna-novak
+      langcode: en
+  field_about:
+    -
+      value: '<p>Ask her about leave, onboarding and anything about working here.</p>'
+      format: content_format
+  field_department:
+    -
+      entity: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
+  field_job_title:
+    -
+      value: 'Head of People and Culture'

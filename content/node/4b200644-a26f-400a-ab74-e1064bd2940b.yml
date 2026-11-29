@@ -1,0 +1,49 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4b200644-a26f-400a-ab74-e1064bd2940b
+  bundle: policy
+  default_langcode: en
+  depends:
+    545ee504-00a9-4d81-acd8-f2d4760439a6: node
+    0f802b44-4650-44ec-a959-ab856f6bf125: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Passwords and devices'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /passwords-and-devices
+      langcode: en
+  body:
+    -
+      value: '<p>Use the company password manager and turn on two-step sign-in. Lock your screen when you step away, and tell IT at once if a device is lost.</p>'
+      format: content_format
+      summary: ''
+  field_department:
+    -
+      entity: 545ee504-00a9-4d81-acd8-f2d4760439a6
+  field_effective_date:
+    -
+      value: '2026-01-01'
+  field_topics:
+    -
+      entity: 0f802b44-4650-44ec-a959-ab856f6bf125

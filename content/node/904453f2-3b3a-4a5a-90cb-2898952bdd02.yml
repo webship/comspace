@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 904453f2-3b3a-4a5a-90cb-2898952bdd02
+  bundle: faq
+  default_langcode: en
+  depends:
+    0f802b44-4650-44ec-a959-ab856f6bf125: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'How do I reset my password?'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /how-do-i-reset-my-password
+      langcode: en
+  body:
+    -
+      value: '<p>Use "Forgot password" on the sign-in page. If you are locked out, ask Ravi Patel or the IT help desk.</p>'
+      format: content_format
+      summary: ''
+  field_topics:
+    -
+      entity: 0f802b44-4650-44ec-a959-ab856f6bf125

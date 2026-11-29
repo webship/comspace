@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6cece045-7090-4238-85c5-16bcac0f3c15
+  bundle: news
+  default_langcode: en
+  depends:
+    50e95142-6b58-4156-9646-fe45157dcc03: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Welcome to our new intranet'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /welcome-our-new-intranet
+      langcode: en
+  body:
+    -
+      value: '<p>Everything about working here is in one place now. Ask the Company assistant anything about the company.</p>'
+      format: content_format
+      summary: ''
+  field_topics:
+    -
+      entity: 50e95142-6b58-4156-9646-fe45157dcc03

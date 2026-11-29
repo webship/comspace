@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 74bde9d5-e585-476f-ba76-10dbd33bf2cb
+  bundle: team_member
+  default_langcode: en
+  depends:
+    47384c89-bc6e-42c5-aacb-a24d3fc46334: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Kenji Watanabe'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /kenji-watanabe
+      langcode: en
+  field_about:
+    -
+      value: '<p>Ask him about budgets, invoices and expenses.</p>'
+      format: content_format
+  field_department:
+    -
+      entity: 47384c89-bc6e-42c5-aacb-a24d3fc46334
+  field_job_title:
+    -
+      value: 'Finance manager'

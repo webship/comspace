@@ -1,0 +1,40 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c89e5766-a710-41f8-9a2c-f7fdc916e6ea
+  bundle: product
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Support Plus'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /support-plus
+      langcode: en
+  body:
+    -
+      value: '<p>Help from our support team on weekdays, with an answer within four hours.</p>'
+      format: content_format
+      summary: ''
+  field_offer_type:
+    -
+      value: service

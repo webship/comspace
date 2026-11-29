@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_about
+    - node.type.team_member
+  module:
+    - text
+id: node.team_member.field_about
+field_name: field_about
+entity_type: node
+bundle: team_member
+label: About
+description: 'What they work on and when to ask them. The Company assistant reads it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

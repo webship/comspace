@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 27ceb608-4dd9-4888-8b3f-bcabb98ee4f3
+  bundle: faq
+  default_langcode: en
+  depends:
+    5188a98d-42ad-4391-ac65-0d8edba7211e: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Who looks after a new customer?'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /who-looks-after-new-customer
+      langcode: en
+  body:
+    -
+      value: '<p>The sales team signs them up, and the onboarding service trains their team in the first month.</p>'
+      format: content_format
+      summary: ''
+  field_topics:
+    -
+      entity: 5188a98d-42ad-4391-ac65-0d8edba7211e

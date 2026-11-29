@@ -1,0 +1,71 @@
+langcode: en
+status: true
+dependencies:
+  # The chat talks through the avatar's chat processor: it goes with them.
+  enforced:
+    config:
+      - avatar.avatar.company_assistant
+    module:
+      - ai_avatar
+  module:
+    - ai_chatbot
+    - user
+  theme:
+    - gin
+# The chat panel (AI Avatar): what to ask first, quick replies, and the
+# topics of questions, policies and news.
+third_party_settings:
+  ai_avatar:
+    starters:
+      - 'How do I book a day off?'
+      - 'What is new at the company?'
+      - 'Who can help me with IT?'
+      - 'What does the travel policy say?'
+    quick_replies:
+      - 'Yes'
+      - 'No'
+      - 'Tell me more'
+    topics: company_topic
+id: gin_company_chat
+theme: gin
+region: pre_content
+weight: 0
+provider: null
+plugin: ai_deepchat_block
+settings:
+  id: ai_deepchat_block
+  label: 'Company assistant'
+  label_display: '0'
+  provider: ai_chatbot
+  bot_name: 'Company assistant'
+  bot_image: ''
+  use_username: 0
+  default_username: ''
+  use_avatar: 0
+  default_avatar: ''
+  first_message: 'Hello! I am the Company assistant. What can I help you find?'
+  loading_message: ''
+  agent_delegation_message: ''
+  stream: 0
+  toggle_state: open
+  width: 100%
+  height: 100%
+  placement: left
+  show_copy_icon: true
+  collapse_minimal: false
+  style_file: 'module:ai_avatar:avatar.yml'
+  disable_csrf: false
+  chat_processor_plugin: ai_avatar
+  plugin_configuration:
+    avatar: company_assistant
+  expansion_method: expand
+  load_strategy: eager
+# Only people who are logged in talk to the avatar and its AI.
+visibility:
+  user_role:
+    id: user_role
+    negate: false
+    context_mapping:
+      user: '@user.current_user_context:current_user'
+    roles:
+      authenticated: authenticated

@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_topics
+    - node.type.policy
+    - taxonomy.vocabulary.company_topic
+id: node.policy.field_topics
+field_name: field_topics
+entity_type: node
+bundle: policy
+label: Topics
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      company_topic: company_topic
+    sort:
+      field: weight
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

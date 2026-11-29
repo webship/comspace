@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
+  bundle: department
+  default_langcode: en
+  depends:
+    e36ce16e-03f2-4a4d-85e2-66fd31842610: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'People and Culture'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /people-and-culture
+      langcode: en
+  field_about:
+    -
+      value: '<p>Hiring, onboarding, leave, wellbeing and learning: everything about working here.</p>'
+      format: content_format
+  field_head:
+    -
+      entity: e36ce16e-03f2-4a4d-85e2-66fd31842610

@@ -1,0 +1,49 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a68c2b0f-caf9-486b-98d2-0c3b008e7f07
+  bundle: policy
+  default_langcode: en
+  depends:
+    0667fa76-916c-4b77-b5bc-c00ca0fdd8f1: node
+    af2ebcef-1c4e-4950-8bf7-b2ea7263d75d: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Annual leave'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /annual-leave
+      langcode: en
+  body:
+    -
+      value: '<p>Everyone has 25 days of paid leave a year, plus public holidays. Book leave at least two weeks ahead with your manager, then add it to the team calendar. Up to five unused days carry over to the next year.</p>'
+      format: content_format
+      summary: ''
+  field_department:
+    -
+      entity: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
+  field_effective_date:
+    -
+      value: '2026-01-01'
+  field_topics:
+    -
+      entity: af2ebcef-1c4e-4950-8bf7-b2ea7263d75d

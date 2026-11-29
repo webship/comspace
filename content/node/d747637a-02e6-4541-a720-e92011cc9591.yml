@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d747637a-02e6-4541-a720-e92011cc9591
+  bundle: team_member
+  default_langcode: en
+  depends:
+    545ee504-00a9-4d81-acd8-f2d4760439a6: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Ravi Patel'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /ravi-patel
+      langcode: en
+  field_about:
+    -
+      value: '<p>Ask him about laptops, accounts and access to tools.</p>'
+      format: content_format
+  field_department:
+    -
+      entity: 545ee504-00a9-4d81-acd8-f2d4760439a6
+  field_job_title:
+    -
+      value: 'IT lead'

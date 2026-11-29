@@ -1,0 +1,15 @@
+name: 'Company Space test fixtures'
+description: 'Sets up the Company Space acceptance suite: the Echo test provider of Drupal AI as the default chat model.'
+type: Testing
+install:
+  - ai
+  - ai_test
+config:
+  strict: false
+  actions:
+    ai.settings:
+      simpleConfigUpdate:
+        default_providers:
+          chat:
+            provider_id: echoai
+            model_id: gpt-test

@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 47384c89-bc6e-42c5-aacb-a24d3fc46334
+  bundle: department
+  default_langcode: en
+  depends:
+    74bde9d5-e585-476f-ba76-10dbd33bf2cb: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: Finance
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /finance
+      langcode: en
+  field_about:
+    -
+      value: '<p>Budgets, invoices, travel and expenses.</p>'
+      format: content_format
+  field_head:
+    -
+      entity: 74bde9d5-e585-476f-ba76-10dbd33bf2cb

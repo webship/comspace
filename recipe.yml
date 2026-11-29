@@ -1,0 +1,135 @@
+name: 'Company Space'
+description: 'A private home on the web for a company: its team and departments, products and services, policies and answers to common questions, and Company assistant, an avatar that helps colleagues find what they need.'
+type: Site
+recipes:
+  - drupal_cms_site_template_base
+  # Webpage: the Webpage content type for the space's public and simple
+  # pages, built with Display Builder, and a contact form.
+  - modules/contrib/webpage/recipes/default
+# Every module whose configuration an action below changes is listed: recipe
+# validation does not count modules that come in as dependencies.
+install:
+  - block
+  - datetime
+  - file
+  - link
+  - node
+  - options
+  - system
+  - taxonomy
+  - text
+  - user
+  - views
+  - avatar
+  - ai
+  - ai_assistant_api
+  - ai_chatbot
+  - ai_avatar
+  - avatar_space
+  # The voice of the guide: ElevenLabs, a text to speech provider of Drupal AI.
+  - key
+  - elevenlabs
+  # The dashboards, built with Display Builder.
+  - display_builder
+  - webdashboard
+  - toolbar
+config:
+  strict: false
+  import:
+    # Optional config of modules a recipe installs is not created: the
+    # Display Builder profile the dashboards are built with.
+    display_builder:
+      - display_builder.profile.default
+  actions:
+    # The administration theme, Gin, is the theme of the whole space.
+    system.theme:
+      simpleConfigUpdate:
+        default: gin
+    # The Company Space logo and colors (Avatar Space), and the toolbar at the top:
+    # the left of the page is the avatar's chat.
+    gin.settings:
+      brandSpace: company
+      simpleConfigUpdate:
+        classic_toolbar: horizontal
+    avatar_space.settings:
+      simpleConfigUpdate:
+        top_toolbar: true
+    system.site:
+      simpleConfigUpdate:
+        # The front page is the dashboard of the person who is logged in.
+        page.front: /admin/webdashboard
+        # The space is private: people who are not signed in are asked to
+        # sign in.
+        page.403: /user/login
+    # The space's content is published as it is saved: the site starts with
+    # Page alone in the editorial workflow.
+    workflows.workflow.basic_editorial:
+      setProperties:
+        type_settings.entity_types.node:
+          - page
+    # Drupal CMS's content editors have a dashboard too. Administrators see
+    # every dashboard, theirs first.
+    ?user.role.content_editor:
+      grantPermissions:
+        - 'can view company_content_editor webdashboard'
+    # Everyone logs in to use the space, its avatar and its AI: after
+    # logging in, people land on the dashboard of their role.
+    # The ElevenLabs key is the Key module's "elevenlabs" key, read from the
+    # ELEVENLABS_API_KEY environment variable: no key is kept in configuration.
+    elevenlabs.settings:
+      simpleConfigUpdate:
+        api_key: elevenlabs
+    webdashboard.settings:
+      simpleConfigUpdate:
+        redirect_after_login: true
+    user.role.anonymous:
+      setProperties:
+        permissions:
+          - 'use klaro'
+    user.role.manager:
+      createIfNotExists:
+        id: manager
+        label: Manager
+      grantPermissions:
+        # Pages of the space, built with Display Builder (Webpage).
+        - 'create webpage content'
+        - 'edit any webpage content'
+        - 'delete any webpage content'
+        # Its dashboard, where its people land after they log in.
+        - 'can view company_manager webdashboard'
+        - 'access content'
+        - 'access content overview'
+        - 'access toolbar'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'manage avatar memories'
+        - 'access deepchat api'
+        - 'create news content'
+        - 'edit any news content'
+        - 'delete any news content'
+        - 'create department content'
+        - 'edit any department content'
+        - 'delete any department content'
+        - 'create team_member content'
+        - 'edit any team_member content'
+        - 'delete any team_member content'
+        - 'create product content'
+        - 'edit any product content'
+        - 'delete any product content'
+        - 'create policy content'
+        - 'edit any policy content'
+        - 'delete any policy content'
+        - 'create faq content'
+        - 'edit any faq content'
+        - 'delete any faq content'
+    user.role.employee:
+      createIfNotExists:
+        id: employee
+        label: Employee
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view company_employee webdashboard'
+        - 'access content'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'

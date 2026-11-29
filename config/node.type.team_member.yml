@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Team member'
+type: team_member
+description: 'Someone who works at the company. The Company assistant knows each of them and what they do.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

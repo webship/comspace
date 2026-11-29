@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_head
+    - node.type.department
+    - node.type.team_member
+id: node.department.field_head
+field_name: field_head
+entity_type: node
+bundle: department
+label: Head
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      team_member: team_member
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

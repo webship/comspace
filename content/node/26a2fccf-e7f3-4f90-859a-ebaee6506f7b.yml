@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 26a2fccf-e7f3-4f90-859a-ebaee6506f7b
+  bundle: news
+  default_langcode: en
+  depends:
+    af2ebcef-1c4e-4950-8bf7-b2ea7263d75d: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Volunteering day in June'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /volunteering-day-june
+      langcode: en
+  body:
+    -
+      value: '<p>Everyone gets a paid day to volunteer for a cause they care about. Sign up with People and Culture.</p>'
+      format: content_format
+      summary: ''
+  field_topics:
+    -
+      entity: af2ebcef-1c4e-4950-8bf7-b2ea7263d75d

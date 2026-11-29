@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Topics
+vid: company_topic
+description: 'What questions, policies and news are about. The Company assistant offers them as topics to talk about.'
+weight: 0
+new_revision: false

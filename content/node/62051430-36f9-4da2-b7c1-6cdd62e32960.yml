@@ -1,0 +1,49 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 62051430-36f9-4da2-b7c1-6cdd62e32960
+  bundle: policy
+  default_langcode: en
+  depends:
+    47384c89-bc6e-42c5-aacb-a24d3fc46334: node
+    34e29745-b186-4e2d-a87e-2f5dda16c78d: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Travel and expenses'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /travel-and-expenses
+      langcode: en
+  body:
+    -
+      value: '<p>Book work travel through the finance team. Keep every receipt and claim expenses within 30 days. Travel by train when the journey is under four hours.</p>'
+      format: content_format
+      summary: ''
+  field_department:
+    -
+      entity: 47384c89-bc6e-42c5-aacb-a24d3fc46334
+  field_effective_date:
+    -
+      value: '2026-01-01'
+  field_topics:
+    -
+      entity: 34e29745-b186-4e2d-a87e-2f5dda16c78d

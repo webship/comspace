@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b05bbe44-f437-4871-8936-9bd7b800f216
+  bundle: faq
+  default_langcode: en
+  depends:
+    af2ebcef-1c4e-4950-8bf7-b2ea7263d75d: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'How do I book a day off?'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /how-do-i-book-day
+      langcode: en
+  body:
+    -
+      value: '<p>Ask your manager first, then add the day to the team calendar. Annual leave is 25 days a year.</p>'
+      format: content_format
+      summary: ''
+  field_topics:
+    -
+      entity: af2ebcef-1c4e-4950-8bf7-b2ea7263d75d
