@@ -12,6 +12,7 @@ recipes:
 # Every module whose configuration an action below changes is listed: recipe
 # validation does not count modules that come in as dependencies.
 install:
+  - klaro
   - block
   - datetime
   - file
@@ -44,6 +45,11 @@ config:
     display_builder:
       - display_builder.profile.default
   actions:
+    # The guide is how the space works: its chat loads without asking.
+    klaro.klaro_app.deepchat:
+      setProperties:
+        default: true
+        required: true
     # The administration theme, Gin, is the theme of the whole space.
     system.theme:
       simpleConfigUpdate:
