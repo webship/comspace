@@ -18,6 +18,7 @@
         "drupal/avatar": "1.0.x-dev",
         "drupal/avatar_space": "1.0.x-dev",
         "drupal/core": "^11.4 || ^12",
+        "drupal/drupal_cms_ai": "^2.2",
         "drupal/drupal_cms_site_template_base": "^2",
         "drupal/elevenlabs": "^1.2",
         "drupal/gemini_provider": "^1.1",

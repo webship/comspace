@@ -3,6 +3,9 @@ description: 'A private home on the web for a company: its team and departments,
 type: Site
 recipes:
   - drupal_cms_site_template_base
+  # Drupal CMS's AI: AI agents, the AI dashboard, alt text, and the choice
+  # of amazee.ai, OpenAI or Anthropic as the provider.
+  - drupal_cms_ai
   # Webpage: the Webpage content type for the space's public and simple
   # pages, built with Display Builder, and a contact form.
   - modules/contrib/webpage/recipes/default
