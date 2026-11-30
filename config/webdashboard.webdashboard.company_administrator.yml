@@ -4,20 +4,34 @@ dependencies:
   config:
     - display_builder.profile.default
   module:
+    - avatar_space
     - ui_patterns
 id: company_administrator
 admin_label: Administrator
-category: 'Company Space'
+category: Company Space
 frontend: false
 weight: -20
 profile: default
 sources:
-  -
-    node_id: company_administrator_layout
+  - node_id: company_administrator_space_cards
+    source_id: block
+    source:
+      plugin_id: webdashboard_item:space_cards
+      webdashboard_item:space_cards:
+        label: ''
+        label_display: '0'
+        links:
+          department: /company/departments
+          faq: /company/questions
+          news: /company
+          policy: /company/policies
+          product: /company/products
+          team_member: /company/team
+  - node_id: company_administrator_layout
     source_id: component
     source:
       component:
-        component_id: 'webdashboard:dashboard_two_one'
+        component_id: webdashboard:dashboard_two_one
         props:
           reverse:
             source_id: checkbox
@@ -26,39 +40,35 @@ sources:
         slots:
           one:
             sources:
-              -
-                node_id: company_administrator_welcome
+              - node_id: company_administrator_welcome
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:welcome'
-                  'webdashboard_item:welcome':
+                  plugin_id: webdashboard_item:welcome
+                  webdashboard_item:welcome:
                     label: ''
                     label_display: '0'
           two:
             sources:
-              -
-                node_id: company_administrator_tasks
+              - node_id: company_administrator_tasks
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:quick_tasks'
-                  'webdashboard_item:quick_tasks':
-                    label: 'Quick tasks'
+                  plugin_id: webdashboard_item:quick_tasks
+                  webdashboard_item:quick_tasks:
+                    label: Quick tasks
                     label_display: visible
           three:
             sources:
-              -
-                node_id: company_administrator_overview
+              - node_id: company_administrator_overview
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:site_overview'
-                  'webdashboard_item:site_overview':
-                    label: 'The space at a glance'
+                  plugin_id: webdashboard_item:site_overview
+                  webdashboard_item:site_overview:
+                    label: The space at a glance
                     label_display: visible
-              -
-                node_id: company_administrator_add
+              - node_id: company_administrator_add
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:add_content_menu'
-                  'webdashboard_item:add_content_menu':
+                  plugin_id: webdashboard_item:add_content_menu
+                  webdashboard_item:add_content_menu:
                     label: Add
                     label_display: visible

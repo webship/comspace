@@ -4,20 +4,34 @@ dependencies:
   config:
     - display_builder.profile.default
   module:
+    - avatar_space
     - ui_patterns
 id: company_employee
 admin_label: Employee
-category: 'Company Space'
+category: Company Space
 frontend: false
 weight: -5
 profile: default
 sources:
-  -
-    node_id: company_employee_layout
+  - node_id: company_employee_space_cards
+    source_id: block
+    source:
+      plugin_id: webdashboard_item:space_cards
+      webdashboard_item:space_cards:
+        label: ''
+        label_display: '0'
+        links:
+          department: /company/departments
+          faq: /company/questions
+          news: /company
+          policy: /company/policies
+          product: /company/products
+          team_member: /company/team
+  - node_id: company_employee_layout
     source_id: component
     source:
       component:
-        component_id: 'webdashboard:dashboard_two_one'
+        component_id: webdashboard:dashboard_two_one
         props:
           reverse:
             source_id: checkbox
@@ -26,42 +40,38 @@ sources:
         slots:
           one:
             sources:
-              -
-                node_id: company_employee_welcome
+              - node_id: company_employee_welcome
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:welcome'
-                  'webdashboard_item:welcome':
+                  plugin_id: webdashboard_item:welcome
+                  webdashboard_item:welcome:
                     label: ''
                     label_display: '0'
           two:
             sources:
-              -
-                node_id: company_employee_company_faq_embed_1
+              - node_id: company_employee_company_faq_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
                     label: Questions
                     label_display: visible
-                    view: 'company_faq:embed_1'
+                    view: company_faq:embed_1
           three:
             sources:
-              -
-                node_id: company_employee_company_news_embed_1
+              - node_id: company_employee_company_news_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
                     label: News
                     label_display: visible
-                    view: 'company_news:embed_1'
-              -
-                node_id: company_employee_company_policies_embed_1
+                    view: company_news:embed_1
+              - node_id: company_employee_company_policies_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'New and updated policies'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: New and updated policies
                     label_display: visible
-                    view: 'company_policies:embed_1'
+                    view: company_policies:embed_1

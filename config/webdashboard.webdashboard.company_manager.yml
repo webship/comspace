@@ -4,20 +4,34 @@ dependencies:
   config:
     - display_builder.profile.default
   module:
+    - avatar_space
     - ui_patterns
 id: company_manager
 admin_label: Manager
-category: 'Company Space'
+category: Company Space
 frontend: false
 weight: -10
 profile: default
 sources:
-  -
-    node_id: company_manager_layout
+  - node_id: company_manager_space_cards
+    source_id: block
+    source:
+      plugin_id: webdashboard_item:space_cards
+      webdashboard_item:space_cards:
+        label: ''
+        label_display: '0'
+        links:
+          department: /company/departments
+          faq: /company/questions
+          news: /company
+          policy: /company/policies
+          product: /company/products
+          team_member: /company/team
+  - node_id: company_manager_layout
     source_id: component
     source:
       component:
-        component_id: 'webdashboard:dashboard_two_one'
+        component_id: webdashboard:dashboard_two_one
         props:
           reverse:
             source_id: checkbox
@@ -26,50 +40,45 @@ sources:
         slots:
           one:
             sources:
-              -
-                node_id: company_manager_welcome
+              - node_id: company_manager_welcome
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:welcome'
-                  'webdashboard_item:welcome':
+                  plugin_id: webdashboard_item:welcome
+                  webdashboard_item:welcome:
                     label: ''
                     label_display: '0'
           two:
             sources:
-              -
-                node_id: company_manager_add_content_menu
+              - node_id: company_manager_add_content_menu
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:add_content_menu'
-                  'webdashboard_item:add_content_menu':
+                  plugin_id: webdashboard_item:add_content_menu
+                  webdashboard_item:add_content_menu:
                     label: Add
                     label_display: visible
           three:
             sources:
-              -
-                node_id: company_manager_company_news_embed_1
+              - node_id: company_manager_company_news_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
                     label: News
                     label_display: visible
-                    view: 'company_news:embed_1'
-              -
-                node_id: company_manager_company_policies_embed_1
+                    view: company_news:embed_1
+              - node_id: company_manager_company_policies_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'New and updated policies'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: New and updated policies
                     label_display: visible
-                    view: 'company_policies:embed_1'
-              -
-                node_id: company_manager_company_team_embed_1
+                    view: company_policies:embed_1
+              - node_id: company_manager_company_team_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
                     label: Team
                     label_display: visible
-                    view: 'company_team:embed_1'
+                    view: company_team:embed_1
