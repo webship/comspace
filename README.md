@@ -3,7 +3,7 @@
 A private home on the web for a company: its team and departments, products and services, policies and answers to common questions, and the Company assistant, an avatar that helps colleagues find what they need.
 
 A Drupal CMS site template of the Avatar Space family: Family, School,
-University, Company and Organization Space.
+University, Company, Organization, Club, Clinic, Dev and Test Space.
 
 ## What it gives you
 
@@ -24,6 +24,11 @@ University, Company and Organization Space.
 Each role has its dashboard, built with [Web Dashboard](https://www.drupal.org/project/webdashboard), [Webpage](https://www.drupal.org/project/webpage)
 and Display Builder. The front page is the dashboard of the person who is logged in, and people land on
 it after they log in. Each list shows the most pressing items first, with a date, a person or a status, and a link to all of them. Change a dashboard in *Structure > Web Dashboards*.
+
+Every dashboard opens with the space at a glance, the *Space cards* of
+[Avatar Space](https://www.drupal.org/project/avatar_space): a card for each
+part of the space, with its icon, what it is for and how many of them the
+person may see, which opens the list.
 
 - **Administrator**: The space at a glance, what they may add, a welcome card, Quick tasks.
 - **Content editor**: The space at a glance, a welcome card, what they may add.
