@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: db5e10b1-23d5-5fe2-ae87-15f120ecb6d9
+  bundle: product
+  default_langcode: en
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Onboarding workshop
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>Onboarding workshop: what it is and who it is for.</p>'
+      format: content_format
+  field_offer_type:
+    - value: service

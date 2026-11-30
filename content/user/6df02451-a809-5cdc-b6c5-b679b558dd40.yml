@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 6df02451-a809-5cdc-b6c5-b679b558dd40
+  default_langcode: en
+default:
+  name:
+    - value: sophie.martin
+  mail:
+    - value: sophie.martin@example.com
+  init:
+    - value: sophie.martin@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: employee

@@ -29,7 +29,7 @@ variables:
   SKIP_ESLINT: 1
   SKIP_STYLELINT: 1
   SKIP_TEST_ONLY_CHANGES: 1
-  _CSPELL_IGNORE_PATHS: 'yarn.lock'
+  _CSPELL_IGNORE_PATHS: 'yarn.lock, content/**'
 
 # Twig 3.30.0 compiles core's drupal_escape filter into a call that fails on
 # every render; keep the CI build below it until a fixed release is out. The

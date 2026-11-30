@@ -1,0 +1,28 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d1c1aff4-5e09-56b8-a893-ba0be817b6de
+  bundle: news
+  default_langcode: en
+  depends:
+    50e95142-6b58-4156-9646-fe45157dcc03: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: New office opens in the spring
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>New office opens in the spring.</p>
+      format: content_format
+  field_topics:
+    - entity: 50e95142-6b58-4156-9646-fe45157dcc03

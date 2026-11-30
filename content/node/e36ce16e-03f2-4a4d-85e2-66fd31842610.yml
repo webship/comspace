@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     0667fa76-916c-4b77-b5bc-c00ca0fdd8f1: node
+    b9a8bb9f-5508-5579-ac52-67cdb7bf350d: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Anna Novak'
+    - value: Anna Novak
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /anna-novak
+    - alias: /anna-novak
       langcode: en
   field_about:
-    -
-      value: '<p>Ask her about leave, onboarding and anything about working here.</p>'
+    - value: <p>Ask her about leave, onboarding and anything about working here.</p>
       format: content_format
   field_department:
-    -
-      entity: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
+    - entity: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
   field_job_title:
-    -
-      value: 'Head of People and Culture'
+    - value: Head of People and Culture
+  field_account:
+    - entity: b9a8bb9f-5508-5579-ac52-67cdb7bf350d

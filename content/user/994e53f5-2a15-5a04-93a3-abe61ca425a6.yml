@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 994e53f5-2a15-5a04-93a3-abe61ca425a6
+  default_langcode: en
+default:
+  name:
+    - value: marco.bianchi
+  mail:
+    - value: marco.bianchi@example.com
+  init:
+    - value: marco.bianchi@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: employee

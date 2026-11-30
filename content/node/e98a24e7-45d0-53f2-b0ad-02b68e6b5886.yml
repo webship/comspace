@@ -1,0 +1,28 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e98a24e7-45d0-53f2-b0ad-02b68e6b5886
+  bundle: faq
+  default_langcode: en
+  depends:
+    0f802b44-4650-44ec-a959-ab856f6bf125: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: How do I reset my laptop password?
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Press Ctrl+Alt+Del and choose Change password, or ask IT support.</p>
+      format: content_format
+  field_topics:
+    - entity: 0f802b44-4650-44ec-a959-ab856f6bf125

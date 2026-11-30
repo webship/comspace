@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 32e9205c-56a9-5a69-9967-c18403a9adee
+  default_langcode: en
+default:
+  name:
+    - value: kenji.watanabe
+  mail:
+    - value: kenji.watanabe@example.com
+  init:
+    - value: kenji.watanabe@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: manager

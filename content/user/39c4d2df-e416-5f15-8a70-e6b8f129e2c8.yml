@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 39c4d2df-e416-5f15-8a70-e6b8f129e2c8
+  default_langcode: en
+default:
+  name:
+    - value: nadia.karim
+  mail:
+    - value: nadia.karim@example.com
+  init:
+    - value: nadia.karim@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: manager

@@ -1,0 +1,28 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6106ddde-0a65-58f0-8d46-7a63429bb388
+  bundle: news
+  default_langcode: en
+  depends:
+    50e95142-6b58-4156-9646-fe45157dcc03: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Quarterly results: a strong quarter'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>Quarterly results: a strong quarter.</p>'
+      format: content_format
+  field_topics:
+    - entity: 50e95142-6b58-4156-9646-fe45157dcc03

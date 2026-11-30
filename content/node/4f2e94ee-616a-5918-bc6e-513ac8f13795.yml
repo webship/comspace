@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4f2e94ee-616a-5918-bc6e-513ac8f13795
+  bundle: product
+  default_langcode: en
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Smart helpdesk
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>Smart helpdesk: what it is and who it is for.</p>'
+      format: content_format
+  field_offer_type:
+    - value: product

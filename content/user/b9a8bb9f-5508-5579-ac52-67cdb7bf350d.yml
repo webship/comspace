@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: b9a8bb9f-5508-5579-ac52-67cdb7bf350d
+  default_langcode: en
+default:
+  name:
+    - value: anna.novak
+  mail:
+    - value: anna.novak@example.com
+  init:
+    - value: anna.novak@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: manager

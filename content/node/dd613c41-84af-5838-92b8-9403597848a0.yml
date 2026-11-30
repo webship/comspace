@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dd613c41-84af-5838-92b8-9403597848a0
+  bundle: team_member
+  default_langcode: en
+  depends:
+    47384c89-bc6e-42c5-aacb-a24d3fc46334: node
+    8f83163b-6d26-5e9d-9dbf-723c1968cbe0: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Ruth Adler
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_job_title:
+    - value: Office manager
+  field_department:
+    - entity: 47384c89-bc6e-42c5-aacb-a24d3fc46334
+  field_account:
+    - entity: 8f83163b-6d26-5e9d-9dbf-723c1968cbe0
+  field_about:
+    - value: <p>Office manager in Finance.</p>
+      format: content_format

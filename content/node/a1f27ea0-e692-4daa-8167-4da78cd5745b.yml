@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     0667fa76-916c-4b77-b5bc-c00ca0fdd8f1: node
+    8b9141a6-fd56-5acd-b73f-130495f39b6c: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Lucia Fernández'
+    - value: Lucia Fernández
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /lucia-fernandez
+    - alias: /lucia-fernandez
       langcode: en
   field_about:
-    -
-      value: '<p>Meeting rooms, the office, visitors and deliveries.</p>'
+    - value: <p>Meeting rooms, the office, visitors and deliveries.</p>
       format: content_format
   field_department:
-    -
-      entity: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
+    - entity: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
   field_job_title:
-    -
-      value: 'Office manager'
+    - value: Office manager
+  field_account:
+    - entity: 8b9141a6-fd56-5acd-b73f-130495f39b6c

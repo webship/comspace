@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3a26b8be-2640-5d60-8016-04ac13a71309
+  bundle: department
+  default_langcode: en
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Sales
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_about:
+    - value: <p>Customers, quotes and partnerships.</p>
+      format: content_format

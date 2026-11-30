@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 1088f2e6-9ab6-5e38-adea-7e9ddd1db14c
+  default_langcode: en
+default:
+  name:
+    - value: ines.moreau
+  mail:
+    - value: ines.moreau@example.com
+  init:
+    - value: ines.moreau@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: manager

@@ -68,6 +68,16 @@ at *Structure » Avatars*). It answers clearly and briefly, points people to the
 - It keeps short notes about the people it knows; they wait for review at
   *Content » Avatar memories* before it uses them, and they expire.
 
+## Demo content
+
+The template comes with a small company to try it with: six departments, the team with their jobs, FAQs, policies, products and services, and news.
+
+Test users, with no password: log in as one with `drush uli NAME`, or set a
+password first. Delete them, or block them, before the site goes live.
+
+- Managers: `anna.novak`, `ines.moreau`, `kenji.watanabe`, `lucia.fernandez`, `nadia.karim`, `ruth.adler`
+- Employees: `aisha.bello`, `kenji.sato`, `marco.bianchi`, `ravi.patel`, `sophie.martin`, `tom.fischer`, `victor.lee`
+
 ## AI providers
 
 The guide's chat needs one chat provider of Drupal AI. The template brings

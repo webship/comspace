@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 674a786b-ad74-5ddc-8cee-eaef310401e2
+  default_langcode: en
+default:
+  name:
+    - value: victor.lee
+  mail:
+    - value: victor.lee@example.com
+  init:
+    - value: victor.lee@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: employee

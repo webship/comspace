@@ -1,0 +1,28 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: de5846c5-8ff3-5ded-a5ef-7b0a00dc0943
+  bundle: faq
+  default_langcode: en
+  depends:
+    99c6578c-bbca-48ee-82cb-17adc003ac85: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: How do I book a meeting room?
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Use the room calendar in the office tools, or ask the guide to book it for you.</p>
+      format: content_format
+  field_topics:
+    - entity: 99c6578c-bbca-48ee-82cb-17adc003ac85

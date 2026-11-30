@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 8b9141a6-fd56-5acd-b73f-130495f39b6c
+  default_langcode: en
+default:
+  name:
+    - value: lucia.fernandez
+  mail:
+    - value: lucia.fernandez@example.com
+  init:
+    - value: lucia.fernandez@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: manager

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: a775da3b-727d-550a-b15b-ce3b241f4cc0
+  default_langcode: en
+default:
+  name:
+    - value: ravi.patel
+  mail:
+    - value: ravi.patel@example.com
+  init:
+    - value: ravi.patel@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: employee

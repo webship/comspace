@@ -1,0 +1,28 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5046e946-7e8a-52ac-9d18-c9752aaae075
+  bundle: faq
+  default_langcode: en
+  depends:
+    af2ebcef-1c4e-4950-8bf7-b2ea7263d75d: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Where do I find my payslip?
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>In the HR portal, under Pay, from the 25th of each month.</p>
+      format: content_format
+  field_topics:
+    - entity: af2ebcef-1c4e-4950-8bf7-b2ea7263d75d

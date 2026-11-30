@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dd078459-7c10-5f0f-a5ca-e3c78eca363f
+  bundle: team_member
+  default_langcode: en
+  depends:
+    0667fa76-916c-4b77-b5bc-c00ca0fdd8f1: node
+    7d68d34e-277b-5b84-87a8-66e3031c98a3: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Tom Fischer
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_job_title:
+    - value: Accountant
+  field_department:
+    - entity: 0667fa76-916c-4b77-b5bc-c00ca0fdd8f1
+  field_account:
+    - entity: 7d68d34e-277b-5b84-87a8-66e3031c98a3
+  field_about:
+    - value: <p>Accountant in People and Culture.</p>
+      format: content_format

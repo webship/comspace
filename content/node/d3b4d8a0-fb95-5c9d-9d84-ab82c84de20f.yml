@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d3b4d8a0-fb95-5c9d-9d84-ab82c84de20f
+  bundle: team_member
+  default_langcode: en
+  depends:
+    3a26b8be-2640-5d60-8016-04ac13a71309: node
+    674a786b-ad74-5ddc-8cee-eaef310401e2: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Victor Lee
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_job_title:
+    - value: Account executive
+  field_department:
+    - entity: 3a26b8be-2640-5d60-8016-04ac13a71309
+  field_account:
+    - entity: 674a786b-ad74-5ddc-8cee-eaef310401e2
+  field_about:
+    - value: <p>Account executive in Sales.</p>
+      format: content_format

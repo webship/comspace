@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 411adea6-c4dd-5965-801f-d95e3c43f411
+  default_langcode: en
+default:
+  name:
+    - value: aisha.bello
+  mail:
+    - value: aisha.bello@example.com
+  init:
+    - value: aisha.bello@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: employee

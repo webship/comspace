@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 7d68d34e-277b-5b84-87a8-66e3031c98a3
+  default_langcode: en
+default:
+  name:
+    - value: tom.fischer
+  mail:
+    - value: tom.fischer@example.com
+  init:
+    - value: tom.fischer@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: employee

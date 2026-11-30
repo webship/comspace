@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 95ee22eb-6213-56bd-b3da-255520b12e07
+  bundle: team_member
+  default_langcode: en
+  depends:
+    257a74ab-4910-5ce9-a4d4-808f6fe4bd43: node
+    1088f2e6-9ab6-5e38-adea-7e9ddd1db14c: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Ines Moreau
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_job_title:
+    - value: Support lead
+  field_department:
+    - entity: 257a74ab-4910-5ce9-a4d4-808f6fe4bd43
+  field_account:
+    - entity: 1088f2e6-9ab6-5e38-adea-7e9ddd1db14c
+  field_about:
+    - value: <p>Support lead in Customer support.</p>
+      format: content_format

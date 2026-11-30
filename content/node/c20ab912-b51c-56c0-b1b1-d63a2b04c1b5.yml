@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c20ab912-b51c-56c0-b1b1-d63a2b04c1b5
+  bundle: policy
+  default_langcode: en
+  depends:
+    34e29745-b186-4e2d-a87e-2f5dda16c78d: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Expenses policy
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>The expenses policy: who, how and when.</p>'
+      format: content_format
+  field_topics:
+    - entity: 34e29745-b186-4e2d-a87e-2f5dda16c78d
+  field_effective_date:
+    - value: '2026-07-01'

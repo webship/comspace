@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 8f83163b-6d26-5e9d-9dbf-723c1968cbe0
+  default_langcode: en
+default:
+  name:
+    - value: ruth.adler
+  mail:
+    - value: ruth.adler@example.com
+  init:
+    - value: ruth.adler@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: manager

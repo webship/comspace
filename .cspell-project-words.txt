@@ -1,6 +1,7 @@
 amazee
 amazeeio
 behaviour
+bianchi
 deepchat
 Druplicon
 echoai
@@ -8,11 +9,13 @@ elevenlabs
 Fernández
 flyp
 infobars
+karim
 kenji
 klaro
 Natshah
 nodesource
 novak
+sato
 swiftshader
 watanabe
 webdashboard

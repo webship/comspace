@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 08c65af1-69df-54df-acfb-edba16a8bbea
+  default_langcode: en
+default:
+  name:
+    - value: kenji.sato
+  mail:
+    - value: kenji.sato@example.com
+  init:
+    - value: kenji.sato@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: employee
