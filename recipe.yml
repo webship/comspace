@@ -45,6 +45,11 @@ config:
     display_builder:
       - display_builder.profile.default
   actions:
+    # The guide is the space's chat, for administrators too: Drupal AI's
+    # own Assistant chat is turned off. Drupal AI wires one chat a page, so
+    # with both, the guide would not start.
+    block.block.ai_chatbot:
+      setStatus: false
     # The guide is how the space works: its chat loads without asking.
     klaro.klaro_app.deepchat:
       setProperties:
