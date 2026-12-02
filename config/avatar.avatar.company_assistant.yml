@@ -42,6 +42,7 @@ abilities:
   memories: true
   memory_review: true
   memory_days: 180
+  browser: true
 people:
   bundles:
     - team_member
