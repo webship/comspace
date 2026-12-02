@@ -115,17 +115,3 @@ Drupal CMS 2 (Drupal 11.4 or 12), [Drupal AI](https://www.drupal.org/project/ai)
 [Avatar](https://www.drupal.org/project/avatar), [AI Avatar](https://www.drupal.org/project/ai_avatar),
 [Avatar Space](https://www.drupal.org/project/avatar_space), [Web Dashboard](https://www.drupal.org/project/webdashboard)
 and [Display Builder](https://www.drupal.org/project/display_builder).
-
-## Tests
-
-The webship-js suite in `tests/` checks that people log in to use the space,
-that each role lands on its dashboard, and that the chat answers (with the Echo
-test model of Drupal AI, from `tests/recipes/comspace_test`). The CI pipeline builds
-a fresh Drupal CMS with this template and runs it; to run it on a local site,
-create an account for each role, set their passwords in the environment (see
-`cucumber.js`), then:
-
-```bash
-yarn install
-LAUNCH_URL=https://example.ddev.site yarn test
-```
